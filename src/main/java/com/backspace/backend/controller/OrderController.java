@@ -1,6 +1,5 @@
 package com.backspace.backend.controller;
 
-import com.backspace.backend.model.Customer;
 import com.backspace.backend.model.Order;
 import com.backspace.backend.repository.OrderRepository;
 import org.springframework.beans.factory.annotation.Autowired;

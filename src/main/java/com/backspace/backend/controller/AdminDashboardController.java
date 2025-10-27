@@ -1,19 +1,16 @@
 package com.backspace.backend.controller;
 
-import com.backspace.backend.model.Order;
 import com.backspace.backend.repository.CustomerRepository;
 import com.backspace.backend.repository.OrderRepository;
 import com.backspace.backend.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
-import java.util.Random;
 
 @CrossOrigin(origins = "http://localhost:4200")
 @RestController
